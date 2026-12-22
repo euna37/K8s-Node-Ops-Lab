@@ -7,7 +7,6 @@
 | worker2 | ens33 | 192.168.30.12/24 | worker |
 | ops | ens33 | 192.168.30.20/24 | Ansible · DNS · NTP · CA · apt cache · Registry |
 | mon | ens33 | 192.168.30.30/24 | Prometheus · Grafana · Alertmanager |
-| Host PC | VMnet3 | 192.168.30.1/24 | 기본 게이트웨이 |
 
 ## hostname 설정
 
@@ -22,7 +21,7 @@ sudo hostnamectl set-hostname master
 
 VM을 복제해 machine-id가 모두 같았기 때문에, 노드를 서로 다른 기계로 인식하도록 재생성하게 구성
 
-master · worker1 · worker2 · mon
+master · worker1 · worker2 · mon · ops
 ```bash
 sudo truncate -s 0 /etc/machine-id
 sudo rm -f /var/lib/dbus/machine-id
