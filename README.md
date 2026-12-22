@@ -2,4 +2,4 @@
 
 ![architecture](images/architecture.png)
 
-Ansible로 쿠버네티스 worker 노드를 추가·삭제하고, Prometheus와 Grafana로 노드 상태를 감시하는 폐쇄망 실습 프로젝트입니다.
+서버를 추가하거나 교체할 때 수작업으로 생기는 설정 누락과 서비스 중단을 막기 위해, 쿠버네티스 노드 운영을 자동화한 프로젝트입니다.
